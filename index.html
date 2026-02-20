@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>🚀 PathPilot AI – Your AI Career & Government Job Copilot</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+</head>
+<body>
+
+<div class="top-bar">
+<h1>🚀 PathPilot AI</h1>
+
+<div class="toggle-container">
+<label class="switch">
+  <input type="checkbox" id="modeToggle" onchange="toggleMode()">
+  <span class="slider"></span>
+</label>
+<span id="modeLabel">Roadmap Mode</span>
+</div>
+
+</div>
+
+<!-- CHAT MODE -->
+<div id="chatMode" style="display:none;">
+<h3>💬 Chat with PathPilot AI</h3>
+<textarea id="chatInput" placeholder="Ask anything about career..."></textarea>
+<br>
+<button onclick="chatAI()">Send</button>
+</div>
+
+<!-- ROADMAP MODE -->
+<div id="formMode">
+<h3>📊 Generate Smart Career Roadmap</h3>
+
+<select id="degree">
+  <option>BSc Computer Science</option>
+  <option>BCA</option>
+  <option>BTech</option>
+  <option>Other</option>
+</select>
+
+<select id="goal">
+  <option>IT Job</option>
+  <option>Government Job</option>
+  <option>Data Science</option>
+  <option>Abroad Job</option>
+</select>
+
+<input id="skills" placeholder="Enter your skills (Python, Java)" />
+<br>
+<button onclick="generateRoadmap()">Generate AI Roadmap</button>
+</div>
+
+<div id="responseBox"></div>
+<script src="script.js"></script>
+<div class="impact-section">
+  <h2>Why PathPilot AI?</h2>
+  <p>
+  80% of Indian students are confused about career direction and government exam preparation.
+  PathPilot AI uses Amazon Nova to generate personalized career roadmaps,
+  identify skill gaps, and guide students with structured action plans.
+  </p>
+</div>
+
+
+</body>
+</html>
