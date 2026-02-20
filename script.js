@@ -19,7 +19,7 @@ async function generateRoadmap(){
   `;
 
   try{
-    const response = await fetch("http://127.0.0.1:3000/ask",
+    const response = await fetch("/ask",
 {
       method:"POST",
       headers:{ "Content-Type":"application/json" },
@@ -61,7 +61,7 @@ async function chatAI(){
   box.innerHTML = "<div class='ai-card'>🤖 Thinking...</div>";
 
   try{
-    const response = await fetch("http://127.0.0.1:3000/ask",{
+    const response = await fetch("/ask",{
       method:"POST",
       headers:{ "Content-Type":"application/json" },
       body: JSON.stringify({ message: msg })
